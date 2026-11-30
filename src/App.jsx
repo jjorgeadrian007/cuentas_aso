@@ -57,6 +57,7 @@ export default function DashboardAsociacion() {
     { id: 49, fecha: "24/11/2026", nombre: "DAVID SAMANIEGO COMPRA CHOCLO Y HUMITA", valor: 3.00 },
     { id: 50, fecha: "24/11/2026", nombre: "Aporte MORALES GUA¥A DIANA CAROLINA ($34 - años anteriores)", valor: 34.00 },
     { id: 51, fecha: "27/11/2026", nombre: "Aporte JACOME ACOSTA NUVIA VIVIANA ($34 - años anteriores)", valor: 34.00 },
+    { id: 52, fecha: "30/11/2026", nombre: "Aporte Julio a Diciembre Tonato Zapata John Jairo", valor: 60.00 },
   ]);
 
   const [egresos] = useState([
