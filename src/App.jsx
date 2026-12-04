@@ -60,7 +60,7 @@ export default function DashboardAsociacion() {
     { id: 52, fecha: "30/11/2026", nombre: "Aporte Julio a Diciembre Tonato Zapata John Jairo", valor: 60.00 },
     { id: 53, fecha: "02/12/2026", nombre: "Aporte Suarez Espinosa Ivonne ($30 - Septiembre - Noviembre 2026)", valor: 30.00 },
     { id: 54, fecha: "03/12/2026", nombre: "Aporte Isabel Dávila (Diciembre 2026)", valor: 10.00 },
-    { id: 55, fecha: "04/12/2026", nombre: "Ganancia Venta de Hornados", valor: 411.00 },
+    { id: 55, fecha: "04/12/2026", nombre: "Ganancia Venta de Hornados", valor: 421.00 },
   ]);
 
   const [egresos] = useState([
