@@ -115,9 +115,9 @@ export default function DashboardAsociacion() {
   ]);
 
 
-  const totalIngresos = ingresos.reduce((sum, item) => sum + item.valor, 0);
+  const totalIngresos = ingresos.reduce((sum, item) => sum + item.valor, 0)+FONDOS_ANTERIORES ;
   const totalEgresos = egresos.reduce((sum, item) => sum + item.valor, 0);
-  const saldoAFavor = FONDOS_ANTERIORES + totalIngresos - totalEgresos;
+  const saldoAFavor =  totalIngresos - totalEgresos;
 
   return (
     <div 
