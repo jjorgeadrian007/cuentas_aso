@@ -61,7 +61,7 @@ export default function DashboardAsociacion() {
     { id: 53, fecha: "02/12/2026", nombre: "Aporte Suarez Espinosa Ivonne ($30 - Septiembre - Noviembre 2026)", valor: 30.00 },
     { id: 54, fecha: "03/12/2026", nombre: "Aporte Isabel Dávila (Diciembre 2026)", valor: 10.00 },
     { id: 55, fecha: "04/12/2026", nombre: "Ganancia Venta de Hornados", valor: 421.00 },
-    { id: 56, fecha: "08/12/2026", nombre: "APORTE JACOME LARA LEONARDO PATRICIO", valor: 40.00},
+    { id: 56, fecha: "08/12/2026", nombre: "APORTE JACOME LARA LEONARDO PATRICIO", valor: 400.00},
   ]);
 
   const [egresos] = useState([
