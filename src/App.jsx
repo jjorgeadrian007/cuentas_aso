@@ -60,9 +60,10 @@ export default function DashboardAsociacion() {
     { id: 52, fecha: "30/11/2026", nombre: "Aporte Julio a Diciembre Tonato Zapata John Jairo", valor: 60.00 },
     { id: 53, fecha: "02/12/2026", nombre: "Aporte Suarez Espinosa Ivonne ($30 - Septiembre - Noviembre 2026)", valor: 30.00 },
     { id: 54, fecha: "03/12/2026", nombre: "Aporte Isabel Dávila (Diciembre 2026)", valor: 10.00 },
-    { id: 55, fecha: "04/12/2026", nombre: "Ganancia Venta de Hornados", valor: 421.00 },
+    { id: 55, fecha: "04/12/2026", nombre: "Ganancia Venta de Hornados", valor: 426.00 },
     { id: 56, fecha: "04/12/2026", nombre: "APORTE CARRERA PILLALAZO JESICA PRICILA (AGOSTO-NOVIEMBRE)", valor: 40.00 },
     { id: 57, fecha: "08/12/2026", nombre: "APORTE JACOME LARA LEONARDO PATRICIO (SEPTIEMBRE-DICIEMBRE)", valor: 40.00},
+    { id: 58, fecha: "09/10/2026", nombre: "Ingreso por Cafeteria Noviembre", valor: 50.00 },
   ]);
 
   const [egresos] = useState([
@@ -111,6 +112,7 @@ export default function DashboardAsociacion() {
     { id: 42, fecha: "23/11/2026", nombre: "Pago 70% Regalos", valor: 497.00 },
     { id: 43, fecha: "24/11/2026", nombre: "Pago 100% Cena 73 personas", valor: 1820.00 },
     { id: 44, fecha: "27/11/2026", nombre: "Pago 100% Regalos 2", valor: 1041.99 },
+    { id: 45, fecha: "04/12/2026", nombre: "Gastos fiestas de Quito (desfile, refrigerios, inscripción coche de madera)", valor: 42.00 },
     
   ]);
 
