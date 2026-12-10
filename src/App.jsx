@@ -113,6 +113,7 @@ export default function DashboardAsociacion() {
     { id: 43, fecha: "24/11/2026", nombre: "Pago 100% Cena 73 personas", valor: 1820.00 },
     { id: 44, fecha: "27/11/2026", nombre: "Pago 100% Regalos 2", valor: 1041.99 },
     { id: 45, fecha: "04/12/2026", nombre: "Gastos fiestas de Quito (desfile, refrigerios, inscripción coche de madera)", valor: 42.00 },
+    { id: 46, fecha: "10/12/2026", nombre: "Pago envió de regalos", valor: 15.00 },
     
   ]);
 
