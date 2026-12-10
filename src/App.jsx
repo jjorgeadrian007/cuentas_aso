@@ -64,6 +64,7 @@ export default function DashboardAsociacion() {
     { id: 56, fecha: "04/12/2026", nombre: "APORTE CARRERA PILLALAZO JESICA PRICILA (AGOSTO-NOVIEMBRE)", valor: 40.00 },
     { id: 57, fecha: "08/12/2026", nombre: "APORTE JACOME LARA LEONARDO PATRICIO (SEPTIEMBRE-DICIEMBRE)", valor: 40.00},
     { id: 58, fecha: "09/10/2026", nombre: "Ingreso por Cafeteria Noviembre", valor: 50.00 },
+    { id: 49, fecha: "10/12/2026", nombre: "Aporte Quimis Abel Linder AGOSTO A NOVIEMBRE 2026", valor: 40.00 },
   ]);
 
   const [egresos] = useState([
