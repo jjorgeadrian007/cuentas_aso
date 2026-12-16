@@ -65,6 +65,7 @@ export default function DashboardAsociacion() {
     { id: 57, fecha: "08/12/2026", nombre: "APORTE JACOME LARA LEONARDO PATRICIO (SEPTIEMBRE-DICIEMBRE)", valor: 40.00},
     { id: 58, fecha: "09/10/2026", nombre: "Ingreso por Cafeteria Noviembre", valor: 50.00 },
     { id: 49, fecha: "10/12/2026", nombre: "Aporte Quimis Abel Linder AGOSTO A NOVIEMBRE 2026", valor: 40.00 },
+    { id: 50, fecha: "16/12/2026", nombre: "Aporte Almuerzo ASO EDWIN CARVAJAL", valor: 30.00 },
   ]);
 
   const [egresos] = useState([
@@ -115,6 +116,7 @@ export default function DashboardAsociacion() {
     { id: 44, fecha: "27/11/2026", nombre: "Pago 100% Regalos 2", valor: 1041.99 },
     { id: 45, fecha: "04/12/2026", nombre: "Gastos fiestas de Quito (desfile, refrigerios, inscripción coche de madera)", valor: 42.00 },
     { id: 46, fecha: "10/12/2026", nombre: "Pago envió de regalos", valor: 15.00 },
+    { id: 47, fecha: "16/12/2026", nombre: "Pago GASTOS DECORACION y SOBRES NAVIDAD", valor: 20.00 },
     
   ]);
 
