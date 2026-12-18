@@ -67,6 +67,7 @@ export default function DashboardAsociacion() {
     { id: 59, fecha: "10/12/2026", nombre: "Aporte Quimis Abel Linder AGOSTO A NOVIEMBRE 2026", valor: 40.00 },
     { id: 60, fecha: "16/12/2026", nombre: "Aporte Almuerzo ASO EDWIN CARVAJAL", valor: 30.00 },
     { id: 61, fecha: "08/12/2026", nombre: "APORTE PAGUAY LOPEZ KLEBER RENE (DICIEMBRE)", valor: 10.00},
+    { id: 62, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO ALEX CANGO", valor: 30.00 },
   ]);
 
   const [egresos] = useState([
