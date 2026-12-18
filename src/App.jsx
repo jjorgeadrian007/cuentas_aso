@@ -68,6 +68,7 @@ export default function DashboardAsociacion() {
     { id: 60, fecha: "16/12/2026", nombre: "Aporte Almuerzo ASO EDWIN CARVAJAL", valor: 30.00 },
     { id: 61, fecha: "08/12/2026", nombre: "APORTE PAGUAY LOPEZ KLEBER RENE (DICIEMBRE)", valor: 10.00},
     { id: 62, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO ALEX CANGO", valor: 30.00 },
+    { id: 63, fecha: "18/12/2026", nombre: "Aporte socios Noviembre", valor: 672.37 },
   ]);
 
   const [egresos] = useState([
@@ -119,7 +120,7 @@ export default function DashboardAsociacion() {
     { id: 45, fecha: "04/12/2026", nombre: "Gastos fiestas de Quito (desfile, refrigerios, inscripción coche de madera)", valor: 42.00 },
     { id: 46, fecha: "10/12/2026", nombre: "Pago envió de regalos", valor: 15.00 },
     { id: 47, fecha: "16/12/2026", nombre: "Pago GASTOS DECORACION y SOBRES NAVIDAD", valor: 20.00 },
-    
+    { id: 48, fecha: "18/12/2026", nombre: "Devolución Aporte Alicia Quizhpe Octubre", valor: 55.79 },
   ]);
 
 
