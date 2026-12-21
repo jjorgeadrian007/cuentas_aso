@@ -121,6 +121,7 @@ export default function DashboardAsociacion() {
     { id: 46, fecha: "10/12/2026", nombre: "Pago envió de regalos", valor: 15.00 },
     { id: 47, fecha: "16/12/2026", nombre: "Pago GASTOS DECORACION y SOBRES NAVIDAD", valor: 20.00 },
     { id: 48, fecha: "18/12/2026", nombre: "Devolución Aporte Alicia Quizhpe Octubre", valor: 55.79 },
+    { id: 49, fecha: "21/12/2026", nombre: "Pago 30% Regalos", valor: 229.50 },
   ]);
 
 
