@@ -73,6 +73,7 @@ export default function DashboardAsociacion() {
     { id: 65, fecha: "18/12/2026", nombre: "Aporte SANDRA VILCAHUANO ($34 - años anteriores)", valor: 34.00 },
     { id: 66, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO GOROZABEL ANZULES  YADIRA MELISSA", valor: 30.00 },
     { id: 67, fecha: "18/12/2026", nombre: "Venta Pavo Jorge Santamaría", valor: 35.00 },
+    { id: 68, fecha: "18/12/2026", nombre: "Aporte Quimis Abel Linder DICIEMBRE 2026", valor: 10.00 },
   ]);
 
   const [egresos] = useState([
@@ -127,6 +128,7 @@ export default function DashboardAsociacion() {
     { id: 48, fecha: "18/12/2026", nombre: "Devolución Aporte Alicia Quizhpe Octubre", valor: 55.79 },
     { id: 49, fecha: "21/12/2026", nombre: "Pago 30% Regalos", valor: 229.50 },
     { id: 50, fecha: "21/12/2026", nombre: "Reserva regalo navidad (restante pavos)", valor: 1225.50 },
+    { id: 51, fecha: "19/11/2026", nombre: "Devolución Aporte Quimis Abel Linder Noviembre", valor: 26.58 },
   ]);
 
 
