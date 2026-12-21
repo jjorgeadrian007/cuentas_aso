@@ -69,6 +69,7 @@ export default function DashboardAsociacion() {
     { id: 61, fecha: "08/12/2026", nombre: "APORTE PAGUAY LOPEZ KLEBER RENE (DICIEMBRE)", valor: 10.00},
     { id: 62, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO ALEX CANGO", valor: 30.00 },
     { id: 63, fecha: "18/12/2026", nombre: "Aporte socios Noviembre", valor: 672.37 },
+    { id: 64, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO IZURIETA MURGUEITIO MARTIN ALESSANDRO", valor: 30.00 },
   ]);
 
   const [egresos] = useState([
