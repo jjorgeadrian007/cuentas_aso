@@ -70,6 +70,9 @@ export default function DashboardAsociacion() {
     { id: 62, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO ALEX CANGO", valor: 30.00 },
     { id: 63, fecha: "18/12/2026", nombre: "Aporte socios Noviembre", valor: 672.37 },
     { id: 64, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO IZURIETA MURGUEITIO MARTIN ALESSANDRO", valor: 30.00 },
+    { id: 65, fecha: "18/12/2026", nombre: "Aporte SANDRA VILCAHUANO ($34 - años anteriores)", valor: 34.00 },
+    { id: 66, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO GOROZABEL ANZULES  YADIRA MELISSA", valor: 30.00 },
+    { id: 67, fecha: "18/12/2026", nombre: "Venta Pavo Jorge Santamaría", valor: 35.00 },
   ]);
 
   const [egresos] = useState([
@@ -123,6 +126,7 @@ export default function DashboardAsociacion() {
     { id: 47, fecha: "16/12/2026", nombre: "Pago GASTOS DECORACION y SOBRES NAVIDAD", valor: 20.00 },
     { id: 48, fecha: "18/12/2026", nombre: "Devolución Aporte Alicia Quizhpe Octubre", valor: 55.79 },
     { id: 49, fecha: "21/12/2026", nombre: "Pago 30% Regalos", valor: 229.50 },
+    { id: 50, fecha: "21/12/2026", nombre: "Reserva regalo navidad (restante pavos)", valor: 1225.50 },
   ]);
 
 
