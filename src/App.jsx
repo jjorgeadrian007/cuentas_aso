@@ -129,7 +129,8 @@ export default function DashboardAsociacion() {
     { id: 48, fecha: "18/12/2026", nombre: "Devolución Aporte Alicia Quizhpe Octubre", valor: 55.79 },
     { id: 49, fecha: "21/12/2026", nombre: "Pago 30% Regalos", valor: 229.50 },
     { id: 50, fecha: "21/12/2026", nombre: "Reserva regalo navidad (restante pavos)", valor: 1225.50 },
-    { id: 51, fecha: "19/11/2026", nombre: "Devolución Aporte Quimis Abel Linder Noviembre", valor: 26.58 },
+    { id: 51, fecha: "19/12/2026", nombre: "Devolución Aporte Quimis Abel Linder Noviembre", valor: 26.58 },
+    { id: 51, fecha: "22/12/2026", nombre: "Pago almuerzos no socios", valor: 100.00 },
   ]);
 
 
