@@ -74,7 +74,8 @@ export default function DashboardAsociacion() {
     { id: 66, fecha: "18/12/2026", nombre: "Aporte Almuerzo ASO GOROZABEL ANZULES  YADIRA MELISSA", valor: 30.00 },
     { id: 67, fecha: "18/12/2026", nombre: "Venta Pavo Jorge Santamaría", valor: 35.00 },
     { id: 68, fecha: "18/12/2026", nombre: "Aporte Quimis Abel Linder DICIEMBRE 2026", valor: 10.00 },
-    { id: 69, fecha: "22/12/2026", nombre: "Aporte LOPEZ MACIAS MAYRA ISABEL ($34 - años anteriores)", valor: 34.00 },
+    { id: 69, fecha: "22/12/2026", nombre: "Aporte TIPANLUISA MALDONADO CONSUELO DEL P. ($34 - años anteriores)", valor: 34.00 },
+    { id: 70, fecha: "22/12/2026", nombre: "Aporte LOPEZ MACIAS MAYRA ISABEL ($34 - años anteriores)", valor: 34.00 },
   ]);
 
   const [egresos] = useState([
