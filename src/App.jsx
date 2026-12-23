@@ -78,6 +78,7 @@ export default function DashboardAsociacion() {
     { id: 70, fecha: "22/12/2026", nombre: "Aporte LOPEZ MACIAS MAYRA ISABEL ($34 - años anteriores)", valor: 34.00 },
     { id: 71, fecha: "22/12/2026", nombre: "Venta Pavo Rosita", valor: 35.00 },
     { id: 71, fecha: "22/12/2026", nombre: "Devolución garantía local", valor: 25.00 },
+     { id: 71, fecha: "23/12/2026", nombre: "Venta Pavo Rosita 2", valor: 35.00 },
   ]);
 
   const [egresos] = useState([
