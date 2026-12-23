@@ -76,6 +76,7 @@ export default function DashboardAsociacion() {
     { id: 68, fecha: "18/12/2026", nombre: "Aporte Quimis Abel Linder DICIEMBRE 2026", valor: 10.00 },
     { id: 69, fecha: "22/12/2026", nombre: "Aporte TIPANLUISA MALDONADO CONSUELO DEL P. ($34 - años anteriores)", valor: 34.00 },
     { id: 70, fecha: "22/12/2026", nombre: "Aporte LOPEZ MACIAS MAYRA ISABEL ($34 - años anteriores)", valor: 34.00 },
+    { id: 71, fecha: "22/12/2026", nombre: "Venta Pavo Rosita", valor: 35.00 },
   ]);
 
   const [egresos] = useState([
@@ -134,6 +135,9 @@ export default function DashboardAsociacion() {
     { id: 52, fecha: "22/12/2026", nombre: "Pago almuerzos no socios", valor: 100.00 },
     { id: 53, fecha: "22/12/2026", nombre: "Pago Bebidas Whyski", valor: 147.00 },
     { id: 54, fecha: "22/12/2026", nombre: "Pago Guitig, Imperial toronja", valor: 35.04 },
+    { id: 54, fecha: "22/12/2026", nombre: "Pago vasos rotos", valor: 10 },
+    { id: 54, fecha: "22/12/2026", nombre: "Pago hora adicional local", valor: 100.00 },
+
   ]);
 
 
